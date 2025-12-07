@@ -15,7 +15,8 @@ function PageComponent() {
 	return (
 		<div>
 			<h1>Home</h1>
-			<Link to="/page-2">🔄 Page 2</Link>
+			<Link to="/page-2">👉 Page 2</Link>
+			<br />
 			<Link to="/">🔄 Refresh</Link>
 		</div>
 	)
