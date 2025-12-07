@@ -9,13 +9,13 @@
 		"test": "vitest run"
 	},
 	"dependencies": {
-		"@tanstack/router-plugin": "^1.133.21",
-		"@tanstack/solid-router": "^1.133.20",
-		"solid-js": "^1.9.9"
+		"@tanstack/router-plugin": "1.140.0",
+		"@tanstack/solid-router": "1.140.0",
+		"solid-js": "1.9.10"
 	},
 	"devDependencies": {
-		"typescript": "^5.7.2",
-		"vite": "^7.1.7",
-		"vite-plugin-solid": "^2.11.10"
+		"typescript": "5.9.3",
+		"vite": "7.2.6",
+		"vite-plugin-solid": "2.11.10"
 	}
 }
